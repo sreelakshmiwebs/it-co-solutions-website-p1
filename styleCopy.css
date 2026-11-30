@@ -1,0 +1,108 @@
+
+	body {
+		margin: 0px
+	}
+	
+	/* header section */
+ header {
+	display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding:10px;
+ }
+
+ #image-box {
+     height: 100px;
+ }
+
+ .links-box ul {
+     display: flex;
+     list-style-type: none;
+     gap: 30px;
+ }
+
+ .links-box ul a {
+     text-decoration: none;
+     color: black;
+ }
+
+ .links-box ul li a:hover {
+     color: rgb(172, 26, 116);
+     text-decoration: underline;
+
+    }
+
+@media (max-width: 768px) {
+  header {
+	flex-wrap: wrap;
+     justify-content: center;
+align-items: center;
+        padding: 0px 15px;
+ }
+}
+
+ 
+
+	div#hero {
+		background-color: dodgerblue;
+		color: white;
+		padding: 50px;
+        text-align: center;
+        
+
+	}
+
+	/* about section */
+	h1#about {
+		text-align: center;
+		font-size: 50px
+	}
+
+	div#display {
+		display: flex;
+		padding: 0px 50px;
+		gap: 30px
+	}
+
+	div#display1 {
+		width: 50%;
+		
+	}
+
+	p#pg1 {
+       
+        text-align:justify;
+	}
+    p#pg2 {
+       
+        text-align:justify;
+	}
+    p#pg3 {
+       
+        text-align:justify;
+	}
+    p#pg4{
+                text-align:justify;
+
+    }
+
+
+	div.img {
+		width: 50%;
+    }
+	h1#heading{
+		 text-align:center;
+		 background-color: aquamarine;
+	}
+	#mainbox{
+		display:flex;
+		 padding:0px 50px; 
+		 gap: 30px;
+		 background-color: bisque;
+	}
+	.subbox{
+	    width:33.33%;
+	}
+	.textalign{
+		text-align:justify;
+	}
